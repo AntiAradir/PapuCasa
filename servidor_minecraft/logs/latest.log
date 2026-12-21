@@ -1,0 +1,287 @@
+[15:24:38] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-1-24.04.1-Ubuntu; Ubuntu null) on Linux 6.8.0-1073-azure (amd64)
+[15:24:38] [ServerMain/INFO]: [bootstrap] Loading Paper 26.4.1-81-main@28342c2 (2026-12-20T21:38:47Z) for Minecraft 26.4.1
+[15:24:39] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[15:24:39] [ServerMain/INFO]: [PluginInitializerManager] Initialized 4 plugins
+[15:24:39] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (4):
+ - NoChatReports (2.7.9), SkinsRestorer (15.12.7), ViaBackwards (5.13.2), ViaVersion (5.13.2)
+[15:24:43] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[15:24:43] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[15:24:44] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 692.6ms
+[15:24:46] [Worker-Main-1/INFO]: Loaded 1919 advancements
+[15:24:47] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[15:24:47] [Server thread/INFO]: Loading properties
+[15:24:47] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[15:24:47] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[15:24:47] [Server thread/INFO]: This server is running Paper version 26.4.1-81-main@28342c2 (2026-12-20T21:38:47Z) (Implementing API version 26.4.1.build.81-alpha)
+[15:24:47] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[15:24:48] [Server thread/INFO]: Default game type: SURVIVAL
+[15:24:48] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:24:48] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[15:24:48] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[15:24:48] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.13.2
+[15:24:48] [Server thread/INFO]: [ViaVersion] ViaVersion 5.13.2 is now loaded. Registering protocol transformers and injecting...
+[15:24:49] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[15:24:49] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[15:24:49] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.13.2
+[15:24:49] [Server thread/INFO]: [NoChatReports] Loading server plugin NoChatReports v2.7.9
+[15:24:49] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.7
+[15:24:49] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.7
+[15:24:50] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.4.1.
+[15:24:51] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[15:24:51] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:24:51] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:24:51] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:24:51] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:24:51] [Server thread/INFO]: Preparing level "world"
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.7
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: 14fdec7
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[15:24:51] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[15:24:51] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[15:24:51] [Server thread/INFO]: Preparing spawn area: 100%
+[15:24:51] [Server thread/INFO]: Prepared spawn area in 72 ms
+[15:24:51] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[15:24:51] [Server thread/INFO]: Prepared spawn area in 0 ms
+[15:24:51] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[15:24:51] [Server thread/INFO]: Prepared spawn area in 1 ms
+[15:24:51] [Server thread/INFO]: Done preparing level "world" (0.580s)
+[15:24:51] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.13.2
+[15:24:51] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.4.1 (779)
+[15:24:51] [Server thread/INFO]: [ViaVersion] The Vanilla protocol of Minecraft 1.20.5-1.21.4 is easily exploitable. If you don't need to support these versions, consider adding them to block-versions in the ViaVersion config: "1.20.5-1.20.6", "1.21-1.21.1", "1.21.2-1.21.3", "1.21.4"
+[15:24:51] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.13.2
+[15:24:51] [Server thread/INFO]: [NoChatReports] Enabling NoChatReports v2.7.9
+[15:24:51] [Server thread/INFO]: [NoChatReports] Loading support for Minecraft version: 26.4.1
+[15:24:51] [Server thread/WARN]: java.lang.NullPointerException: Cannot invoke "com.tcoded.nochatreports.nms.NmsVersion.name()" because the return value of "com.tcoded.nochatreports.nms.NmsVersion.getNmsVersion(String)" is null
+[15:24:51] [Server thread/WARN]: 	at NoChatReports-2.7.9.jar//com.tcoded.nochatreports.nms.NmsProvider.getNmsProvider(NmsProvider.java:17)
+[15:24:51] [Server thread/WARN]: 	at NoChatReports-2.7.9.jar//com.tcoded.nochatreports.plugin.NoChatReports.onEnable(NoChatReports.java:130)
+[15:24:51] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280)
+[15:24:51] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201)
+[15:24:51] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109)
+[15:24:51] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519)
+[15:24:51] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:564)
+[15:24:51] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:521)
+[15:24:51] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:647)
+[15:24:51] [Server thread/WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:347)
+[15:24:51] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1257)
+[15:24:51] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:302)
+[15:24:51] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:24:51] [Server thread/ERROR]: [NoChatReports] Failed to load NMS provider for Minecraft version: 26.4.1
+[15:24:51] [Server thread/INFO]: [NoChatReports] Disabling NoChatReports v2.7.9
+[15:24:51] [Server thread/ERROR]: Error occurred while disabling NoChatReports v2.7.9
+java.lang.NullPointerException: Cannot invoke "com.tcoded.nochatreports.nms.NmsProvider.getChannelInjector()" because "this.nmsProvider" is null
+	at NoChatReports-2.7.9.jar//com.tcoded.nochatreports.plugin.NoChatReports.onDisable(NoChatReports.java:177) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:286) ~[paper-api-26.4.1.build.81-alpha.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugin(PaperPluginInstanceManager.java:236) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.disablePlugin(PaperPluginManagerImpl.java:114) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at org.bukkit.plugin.SimplePluginManager.disablePlugin(SimplePluginManager.java:549) ~[paper-api-26.4.1.build.81-alpha.jar:?]
+	at NoChatReports-2.7.9.jar//com.tcoded.nochatreports.plugin.NoChatReports.onEnable(NoChatReports.java:137) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-26.4.1.build.81-alpha.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:201) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:519) ~[paper-api-26.4.1.build.81-alpha.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:564) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:521) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:647) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:347) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1257) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:302) ~[paper-26.4.1.jar:26.4.1-81-28342c2]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[15:24:51] [Server thread/INFO]: [spark] Starting background profiler...
+[15:24:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:24:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:24:52] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:24:52] [Server thread/INFO]: Running delayed init tasks
+[15:24:52] [Server thread/INFO]: Done (15.123s)! For help, type "help"
+[15:24:52] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[15:25:10] [User Authenticator #0/INFO]: UUID of player AntiAlther is 29e5b90a-c008-3d2b-923c-79d9a69295a9
+[15:25:12] [Server thread/INFO]: System chat: AntiAlther joined the game
+[15:25:12] [Server thread/INFO]: AntiAlther[/127.136.55.190:45539] logged in with entity id 39 at ([minecraft:overworld]-16.671505548742473, 104.1212968405392, -8.335188440798964)
+[15:25:28] [Server thread/INFO]: AntiAlther issued server command: /tps
+[15:25:34] [Server console handler/WARN]: [org.jline] History file /workspaces/PapuCasa/servidor_minecraft/.paper/console_history is accessible by other users; consider 'chmod 600'
+[15:25:34] [Server thread/INFO]: System chat: Made AntiAlther a server operator
+[15:25:44] [User Authenticator #1/INFO]: UUID of player Milaa is 43b97b63-074d-3b28-a578-335f0a60f0a8
+[15:25:45] [Server thread/INFO]: System chat: Milaa joined the game
+[15:25:45] [Server thread/INFO]: Milaa[/127.53.24.136:47611] logged in with entity id 630 at ([minecraft:overworld]-8.5, 96.0, -6.5)
+[15:25:50] [Server thread/INFO]: AntiAlther issued server command: /time set minecraft:day
+[15:25:50] [Server thread/INFO]: System chat: [AntiAlther: Set minecraft:overworld to time marker minecraft:day]
+[15:28:43] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Stone Age]
+[15:28:54] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Getting an Upgrade]
+[15:29:34] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Monster Hunter]
+[15:30:57] [Server thread/INFO]: System chat: Milaa has made the advancement [Stone Age]
+[15:32:08] [Server thread/INFO]: System chat: Milaa has made the advancement [Getting an Upgrade]
+[15:32:17] [Server thread/INFO]: AntiAlther issued server command: /tps
+[15:35:33] [Server thread/INFO]: System chat: Milaa has made the advancement [Acquire Hardware]
+[15:39:45] [Server thread/INFO]: AntiAlther issued server command: /tps
+[15:42:01] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Sweet Dreams]
+[15:42:08] [Server thread/INFO]: System chat: Milaa has made the advancement [Sweet Dreams]
+[15:45:30] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Acquire Hardware]
+[15:56:01] [Async Chat Thread - #0/INFO]: [Not Secure] <AntiAlther> calm, down
+[15:56:07] [Async Chat Thread - #0/INFO]: [Not Secure] <Milaa> ok
+[15:56:37] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Not Today, Thank You]
+[15:59:08] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Take Aim]
+[16:13:54] [Server thread/INFO]: Villager Villager['Villager'/1356, uuid='c48d6928-94de-4ee9-8e17-cddb3b2f0a68', l='ServerLevel[world]', x=361.57, y=90.00, z=68.24, cpos=[22, 4], tl=57202, v=true] died, message: 'Villager was slain by Zombie'
+[16:16:04] [Server thread/INFO]: System chat: Milaa has made the advancement [Monster Hunter]
+[16:16:56] [Server thread/INFO]: System chat: Milaa has made the advancement [Not Today, Thank You]
+[16:20:01] [Server thread/INFO]: System chat: Milaa was slain by Zombie
+[16:46:38] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> oye
+[16:46:41] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> mande
+[16:46:43] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> los lentes estos son de plastico
+[16:46:45] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> entonces
+[16:46:48] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> que
+[16:46:54] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> me queria rascar donde estaban puestos
+[16:46:55] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> yt cuando toco
+[16:47:00] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> parece como que hay un hueco
+[16:47:02] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> que
+[16:47:04] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> 😭😭😭😭
+[16:47:07] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> como
+[16:47:14] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> tienes un hueco en la cara o qye
+[16:47:15] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> es como caundo te pones esos adifonos en la cabeza
+[16:47:18] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> y te lo abulta
+[16:47:19] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> asi
+[16:47:24] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> ayuda
+[16:47:28] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> y dnd
+[16:47:41] [Async Chat Thread - #2/INFO]: [Not Secure] <Milaa> por los cachetes?
+[16:48:12] [Async Chat Thread - #2/INFO]: [Not Secure] <AntiAlther> si maso
+[16:52:54] [Server thread/INFO]: AntiAlther lost connection: Disconnected
+[16:52:54] [Server thread/INFO]: System chat: AntiAlther left the game
+[16:52:58] [User Authenticator #2/INFO]: UUID of player AntiAlther is 29e5b90a-c008-3d2b-923c-79d9a69295a9
+[16:52:59] [Server thread/INFO]: System chat: AntiAlther joined the game
+[16:52:59] [Server thread/INFO]: AntiAlther[/127.136.55.190:59367] logged in with entity id 20791 at ([minecraft:overworld]436.83542341875113, 97.02442408821369, 93.21776609311301)
+[17:12:02] [Server thread/INFO]: Villager Villager['Villager'/1284, uuid='6e0bff81-5e9f-4cc4-b51e-bc8a5536a7d3', l='ServerLevel[world]', x=398.56, y=90.95, z=106.10, cpos=[24, 6], tl=126954, v=true] died, message: 'Villager was speared by Zombie'
+[17:16:08] [Server thread/INFO]: AntiAlther lost connection: Disconnected
+[17:16:08] [Server thread/INFO]: System chat: AntiAlther left the game
+[17:16:10] [User Authenticator #3/INFO]: UUID of player AntiAlther is 29e5b90a-c008-3d2b-923c-79d9a69295a9
+[17:16:11] [Server thread/INFO]: System chat: AntiAlther joined the game
+[17:16:11] [Server thread/INFO]: AntiAlther[/127.136.55.190:46573] logged in with entity id 24464 at ([minecraft:overworld]426.9744247682514, 94.0, 110.66830173583868)
+[17:18:32] [Server thread/INFO]: System chat: Milaa was slain by AntiAlther
+[17:18:38] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:18:39] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:18:39] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:18:39] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:18:40] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:18:40] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:18:40] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:18:40] [Async Chat Thread - #4/INFO]: [Not Secure] <AntiAlther> DAB SIX SEVEN PASO DE YAMAL
+[17:20:40] [Server thread/INFO]: System chat: Milaa was slain by AntiAlther
+[17:20:57] [Server thread/INFO]: Milaa lost connection: Disconnected
+[17:20:57] [Server thread/INFO]: System chat: Milaa left the game
+[17:21:18] [User Authenticator #4/INFO]: UUID of player Milaa is 43b97b63-074d-3b28-a578-335f0a60f0a8
+[17:21:19] [Server thread/INFO]: System chat: Milaa joined the game
+[17:21:19] [Server thread/INFO]: Milaa[/127.53.24.136:47211] logged in with entity id 25481 at ([minecraft:overworld]-11.932604619848709, 98.0, 0.33942762232227364)
+[17:22:05] [Async Chat Thread - #6/INFO]: [Not Secure] <Milaa> HAZME TP RAPIDO
+[17:22:10] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[17:22:10] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[17:22:16] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> mijita
+[17:22:17] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> peor
+[17:22:21] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> muevete a tus itemts
+[17:22:22] [Async Chat Thread - #6/INFO]: [Not Secure] <Milaa> peor que
+[17:22:25] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> 🥀🥀
+[17:22:36] [Async Chat Thread - #6/INFO]: [Not Secure] <Milaa> que te pasa
+[17:22:41] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> no me apsa nada
+[17:23:11] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> oye oy
+[17:23:12] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> pasa pasa
+[17:23:21] [Async Chat Thread - #6/INFO]: [Not Secure] <Milaa> ola ola
+[17:23:25] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> pas apasa
+[17:23:31] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> QUE
+[17:23:31] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> PERO
+[17:23:33] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> XDD
+[17:23:34] [Async Chat Thread - #6/INFO]: [Not Secure] <Milaa> qqq
+[17:23:37] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> lo abrimos al mismo tiempo
+[17:23:39] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> q tiro
+[17:23:46] [Async Chat Thread - #6/INFO]: [Not Secure] <Milaa> OYE YA DEJA DE COPIARME
+[17:23:52] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> tu me copias..
+[17:24:06] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> oye oy
+[17:24:12] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> esperame un rato voy a comer :D
+[17:24:19] [Async Chat Thread - #6/INFO]: [Not Secure] <Milaa> JUSTO REGRESE
+[17:24:37] [Async Chat Thread - #6/INFO]: [Not Secure] <AntiAlther> when te quedas afk
+[17:25:34] [Server thread/INFO]: Milaa lost connection: Disconnected
+[17:25:34] [Server thread/INFO]: System chat: Milaa left the game
+[17:25:40] [User Authenticator #5/INFO]: UUID of player Milaa is 43b97b63-074d-3b28-a578-335f0a60f0a8
+[17:25:41] [Server thread/INFO]: System chat: Milaa joined the game
+[17:25:41] [Server thread/INFO]: Milaa[/127.53.24.136:33847] logged in with entity id 26466 at ([minecraft:overworld]407.3830086838715, 94.0, 101.95551918166451)
+[17:39:53] [Server thread/INFO]: System chat: AntiAlther was slain by Milaa
+[17:42:50] [Async Chat Thread - #8/INFO]: [Not Secure] <AntiAlther> ES PARA DIVERTIRSE NO PARA ESTRESARS
+[17:42:57] [Async Chat Thread - #8/INFO]: [Not Secure] <AntiAlther> dios
+[17:42:58] [Async Chat Thread - #8/INFO]: [Not Secure] <AntiAlther> JDASJDSAJ
+[17:46:49] [Async Chat Thread - #10/INFO]: [Not Secure] <AntiAlther> oi oi oi
+[17:46:54] [Async Chat Thread - #10/INFO]: [Not Secure] <AntiAlther> oye
+[17:46:59] [Async Chat Thread - #10/INFO]: [Not Secure] <AntiAlther> nada
+[17:47:06] [Async Chat Thread - #10/INFO]: [Not Secure] <Milaa> Muerete
+[18:00:18] [Server thread/INFO]: System chat: Milaa fell from a high place
+[18:00:33] [Server thread/INFO]: Milaa issued server command: /tp
+[18:00:38] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:00:38] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:03:33] [Async Chat Thread - #12/INFO]: [Not Secure] <AntiAlther> qiue estamos jguand ocomo el sujeto ese pinguino que hace reflecxiones como farid dick
+[18:04:25] [Server thread/INFO]: Milaa lost connection: Disconnected
+[18:04:25] [Server thread/INFO]: System chat: Milaa left the game
+[18:04:28] [User Authenticator #6/INFO]: UUID of player Milaa is 43b97b63-074d-3b28-a578-335f0a60f0a8
+[18:04:29] [Server thread/INFO]: System chat: Milaa joined the game
+[18:04:29] [Server thread/INFO]: Milaa[/127.53.24.136:49623] logged in with entity id 38617 at ([minecraft:overworld]499.8082192418583, -11.0, 191.16869329736386)
+[18:05:18] [Server thread/INFO]: System chat: AntiAlther was slain by Milaa
+[18:05:23] [Server thread/INFO]: AntiAlther issued server command: /ban Milaa
+[18:05:23] [Server thread/INFO]: System chat: [AntiAlther: Banned Milaa: Banned by an operator.]
+[18:05:23] [Server thread/INFO]: Milaa lost connection: You are banned from this server
+[18:05:23] [Server thread/INFO]: System chat: Milaa left the game
+[18:05:28] [Server thread/INFO]: AntiAlther issued server command: /pardon Milaa
+[18:05:28] [Server thread/INFO]: System chat: [AntiAlther: Unbanned Milaa]
+[18:05:41] [Server thread/INFO]: Villager Villager['Villager'/979, uuid='b3b52dfd-d77c-4576-b8f1-3831ab6088bd', l='ServerLevel[world]', x=351.30, y=96.00, z=70.58, cpos=[21, 4], tl=191582, v=true] died, message: 'Villager was slain by Zombie'
+[18:06:29] [User Authenticator #7/INFO]: UUID of player Milaa is 43b97b63-074d-3b28-a578-335f0a60f0a8
+[18:06:30] [Server thread/INFO]: System chat: Milaa joined the game
+[18:06:30] [Server thread/INFO]: Milaa[/127.53.24.136:57727] logged in with entity id 39255 at ([minecraft:overworld]501.67715523253855, -15.0, 209.65381368234242)
+[18:06:56] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa
+[18:06:56] [Server thread/INFO]: System chat: [AntiAlther: Teleported AntiAlther to Milaa]
+[18:09:26] [Server thread/INFO]: System chat: Milaa was slain by AntiAlther
+[18:09:30] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa
+[18:09:30] [Server thread/INFO]: System chat: [AntiAlther: Teleported AntiAlther to Milaa]
+[18:09:49] [Server thread/INFO]: System chat: [AntiAlther: Set own game mode to Spectator Mode]
+[18:10:47] [Server thread/INFO]: System chat: [AntiAlther: Set own game mode to Survival Mode]
+[18:10:50] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:10:50] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:11:53] [Server thread/INFO]: System chat: AntiAlther was slain by Milaa
+[18:12:00] [Server thread/INFO]: AntiAlther issued server command: /tp mil
+[18:12:01] [Server thread/INFO]: AntiAlther issued server command: /tp mil
+[18:12:02] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa
+[18:12:02] [Server thread/INFO]: System chat: [AntiAlther: Teleported AntiAlther to Milaa]
+[18:12:25] [Server thread/INFO]: System chat: Milaa was slain by AntiAlther
+[18:12:32] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:12:32] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:14:50] [Server thread/INFO]: System chat: Milaa was shot by AntiAlther
+[18:14:55] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:14:55] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:16:43] [Server thread/INFO]: System chat: Milaa was slain by AntiAlther
+[18:16:52] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:16:52] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:21:10] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Suit Up]
+[18:21:17] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Isn't It Iron Pick?]
+[18:21:19] [Server thread/INFO]: System chat: Milaa has made the advancement [Suit Up]
+[18:23:01] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Diamonds!]
+[18:28:15] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:28:15] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:28:38] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Cover Me with Diamonds]
+[18:28:51] [Server thread/INFO]: System chat: Milaa has made the advancement [Cover Me with Diamonds]
+[18:32:24] [Server thread/INFO]: System chat: AntiAlther has made the advancement [Sneak 100]
+[18:49:55] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:49:55] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:53:23] [Async Chat Thread - #14/INFO]: [Not Secure] <Milaa> ;c....
+[18:54:50] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa AntiAlther
+[18:54:50] [Server thread/INFO]: System chat: [AntiAlther: Teleported Milaa to AntiAlther]
+[18:57:26] [Server thread/INFO]: System chat: AntiAlther was slain by Milaa
+[18:57:30] [Server thread/INFO]: AntiAlther issued server command: /tp Milaa
+[18:57:30] [Server thread/INFO]: System chat: [AntiAlther: Teleported AntiAlther to Milaa]
+[18:59:01] [Server thread/INFO]: System chat: Milaa was doomed to fall by AntiAlther
+[19:00:15] [Async Chat Thread - #16/INFO]: [Not Secure] <AntiAlther> oye
+[19:00:30] [Async Chat Thread - #16/INFO]: [Not Secure] <AntiAlther> toma la papa
+[19:00:32] [Async Chat Thread - #17/INFO]: [Not Secure] <AntiAlther> :D
+[19:00:39] [Async Chat Thread - #17/INFO]: [Not Secure] <AntiAlther> es la papa de la paz
+[19:03:51] [Async Chat Thread - #18/INFO]: [Not Secure] <Milaa> hola
+[19:09:50] [Async Chat Thread - #20/INFO]: [Not Secure] <Milaa> zzz
+[19:18:49] [Server thread/INFO]: System chat: Milaa hit the ground too hard
